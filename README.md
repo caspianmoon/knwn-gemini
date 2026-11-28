@@ -4,6 +4,8 @@
 
 <p align="center">See how ChatGPT, Perplexity, Gemini, Google AI Overviews and other AI engines mention and cite your brand, with the answers behind every number, from Gemini CLI.</p>
 
+<p align="center"><a href="https://glama.ai/mcp/connectors/app.knwn/knwn"><img src="https://glama.ai/mcp/connectors/app.knwn/knwn/badges/score.svg" alt="KNWN MCP connector on Glama"></a></p>
+
 ```sh
 gemini extensions install https://github.com/caspianmoon/knwn-gemini
 ```
